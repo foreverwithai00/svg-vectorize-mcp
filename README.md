@@ -37,6 +37,17 @@ node ./index.mjs --self-test
 node --test ./test.mjs
 ```
 
+## Glama MCP Server Listing
+
+<a href="https://glama.ai/mcp/servers/foreverwithai00/svg-vectorize-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/foreverwithai00/svg-vectorize-mcp/badge" alt="svg-vectorize-mcp MCP server" />
+</a>
+
+Visit the [Glama MCP server listing](https://glama.ai/mcp/servers/foreverwithai00/svg-vectorize-mcp) to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## License
 
 MIT
