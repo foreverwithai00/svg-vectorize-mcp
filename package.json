@@ -1,0 +1,32 @@
+{
+  "name": "svg-vectorize-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency local MCP server & CLI for SVG path tracing, AutoCAD AC1015 DXF conversion with laser kerf offset, and SVG optimization.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://svgcutstudio.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/foreverwithai00/svg-vectorize-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "svg",
+    "dxf",
+    "laser-cutting",
+    "vectorize",
+    "svg-optimizer"
+  ],
+  "bin": {
+    "svg-vectorize-mcp": "./index.mjs"
+  },
+  "main": "./index.mjs",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test ./test.mjs",
+    "self-test": "node ./index.mjs --self-test"
+  }
+}
